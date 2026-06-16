@@ -69,9 +69,11 @@ const Scene = () => {
               animations.startIntro();
             }, 2500);
           });
-          window.addEventListener("resize", () =>
-            handleResize(renderer, camera, canvasDiv, character)
-          );
+          const resizeHandler = () => {
+  handleResize(renderer, camera, canvasDiv, character);
+};
+
+window.addEventListener("resize", resizeHandler);
         }
       });
 
